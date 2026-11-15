@@ -1,3 +1,4 @@
+-- Задача 1
 -- Исходная ненормализованная таблица
 CREATE DATABASE my_database;
 USE my_database;
